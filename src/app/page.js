@@ -152,12 +152,13 @@ const App = () => {
       
       <div className="no-print" style={{marginBottom: '20px', padding: '15px', backgroundColor: '#f0f9ff', border: '1px solid #3b82f6', borderRadius: '6px'}}>
         <h3 style={{margin: '0 0 10px 0', color: '#1e40af'}}>For Clean Printing (No Headers/Footers):</h3>
-        <p style={{margin: '5px 0', fontSize: '14px'}}><strong>Chrome/Edge:</strong> In print dialog → More settings → Uncheck "Headers and footers"</p>
-        <p style={{margin: '5px 0', fontSize: '14px'}}><strong>Firefox:</strong> In print dialog → Page Setup → Set Headers & Footers to "Blank"</p>
-        <p style={{margin: '5px 0', fontSize: '14px'}}><strong>Safari:</strong> In print dialog → Uncheck "Print headers and footers"</p>
+        <p style={{margin: '5px 0', fontSize: '14px'}}><strong>Chrome/Edge:</strong> In print dialog → More settings → Uncheck &quot;Headers and footers&quot;</p>
+        <p style={{margin: '5px 0', fontSize: '14px'}}><strong>Firefox:</strong> In print dialog → Page Setup → Set Headers &amp; Footers to &quot;Blank&quot;</p>
+        <p style={{margin: '5px 0', fontSize: '14px'}}><strong>Safari:</strong> In print dialog → Uncheck &quot;Print headers and footers&quot;</p>
       </div>
       
-      <div className="max-w-4xl mx-auto p-8 bg-white shadow-lg border print-container">
+      <div className="max-w-4xl mx-auto p-8 bg-white shadow-lg border print-container relative">
+        {/* Watermark */}
         <div 
           className="absolute inset-0 flex items-center justify-center pointer-events-none z-10"
           style={{
@@ -172,6 +173,7 @@ const App = () => {
         >
           PREVIEW ONLY
         </div>
+        
         {/* Header */}
         <div className="border-b-2 border-gray-800 pb-4 mb-6 print-header print-no-break">
           <div className="flex justify-between items-start">
