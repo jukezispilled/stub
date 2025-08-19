@@ -10,7 +10,7 @@ const App = () => {
   // Payroll calculations
   const grossPay = 1000.00;
   const federalTaxRate = 0.22; // 22% federal tax bracket
-  const stateTaxRate = 0.0685; // NY state tax rate
+  const stateTaxRate = 0.055; // NY state tax rate
   const socialSecurityRate = 0.062; // 6.2%
   const medicareRate = 0.0145; // 1.45%
   const healthInsurance = 45.00; // Weekly health insurance
